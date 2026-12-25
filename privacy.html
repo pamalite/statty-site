@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Statty</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0f1216;
+      --card: rgba(255, 255, 255, 0.06);
+      --border: rgba(255, 255, 255, 0.14);
+      --text: #f5f7fa;
+      --muted: #9aa3b0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      background: radial-gradient(circle at top, #1b212a 0%, var(--bg) 65%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+      padding: 48px 20px;
+    }
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px;
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+    }
+    h1 {
+      font-size: 1.9rem;
+      margin: 0 0 6px;
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      font-size: 1.1rem;
+      margin: 24px 0 8px;
+    }
+    p, li {
+      color: var(--muted);
+    }
+    ul {
+      padding-left: 20px;
+    }
+    a {
+      color: var(--text);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .updated {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <h1>Privacy Policy</h1>
+      <p class="updated">Effective Date: December 25, 2026</p>
+
+      <p><strong>Statty</strong> is designed to be privacy-first. We do not collect, store, sell, or share any personal data.</p>
+
+      <h2>1. Data Collection</h2>
+      <p>Statty does <strong>not</strong> require user accounts, does <strong>not</strong> include third-party advertising SDKs, and does <strong>not</strong> collect personal information, analytics, or usage telemetry.</p>
+
+      <h2>2. Photo Library Access &amp; On-Device Processing</h2>
+      <ul>
+        <li>Photos and transparent sticker images you select are accessed solely through Apple's privacy-preserving system Photo Picker (<code>PhotosPicker</code>).</li>
+        <li>All image editing, Core Image filtering, Vision sticker validation, and full-resolution rendering occur <strong>100% locally on your device</strong>.</li>
+        <li>Your photos are never uploaded to any external server.</li>
+        <li>Exported images are only shared or saved to your Photo Library when you explicitly choose an action in the iOS Share Sheet.</li>
+      </ul>
+
+      <h2>3. Children's Privacy</h2>
+      <p>Because Statty collects no personal information from anyone, it does not knowingly collect data from children under 13.</p>
+
+      <h2>4. Changes to This Policy</h2>
+      <p>If this Privacy Policy is ever updated, the revised version will be posted on this page with an updated effective date.</p>
+
+      <h2>5. Contact</h2>
+      <p>If you have any questions about this Privacy Policy, please reach out via our support page:</p>
+      <p><a href="https://github.com/pamalite/statty-ios/issues">github.com/pamalite/statty-ios/issues</a></p>
+
+      <p style="margin-top: 24px;"><a href="./index.html">&larr; Back to Statty Support</a></p>
+    </section>
+
+    <footer>
+      &copy; 2026 Statty
+    </footer>
+  </main>
+</body>
+</html>
