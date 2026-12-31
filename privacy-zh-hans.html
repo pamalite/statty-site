@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>隐私政策 — Statty</title>
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <link rel="apple-touch-icon" href="./icon.png" />
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0f1216;
+      --card: rgba(255, 255, 255, 0.06);
+      --border: rgba(255, 255, 255, 0.14);
+      --text: #f5f7fa;
+      --muted: #9aa3b0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "SF Pro Text", "Helvetica Neue", sans-serif;
+      background: radial-gradient(circle at top, #1b212a 0%, var(--bg) 65%);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+      padding: 48px 20px;
+    }
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px;
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+    }
+    .top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .brand-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px;
+      font-size: 0.78rem;
+    }
+    .lang-switch a,
+    .lang-switch span {
+      padding: 4px 10px;
+      border-radius: 999px;
+      text-decoration: none;
+      color: var(--muted);
+    }
+    .lang-switch a:hover {
+      color: var(--text);
+    }
+    .lang-switch .active {
+      background: rgba(255, 255, 255, 0.16);
+      color: var(--text);
+      font-weight: 600;
+    }
+    .app-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+      flex-shrink: 0;
+    }
+    h1 {
+      font-size: 1.85rem;
+      margin: 0;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+    h2 {
+      font-size: 1.1rem;
+      margin: 24px 0 8px;
+    }
+    p, li {
+      color: var(--muted);
+    }
+    ul {
+      padding-left: 20px;
+    }
+    a {
+      color: var(--text);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .updated {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <div class="top-row">
+        <div class="brand-header">
+          <a href="./index-zh-hans.html" aria-label="返回 Statty">
+            <img class="app-icon" src="./icon.png" alt="Statty 应用图标" width="44" height="44" />
+          </a>
+          <h1>隐私政策</h1>
+        </div>
+        <nav class="lang-switch" aria-label="语言">
+          <a href="./privacy.html">EN</a>
+          <span class="active">简体</span>
+          <a href="./privacy-zh-hant.html">繁體</a>
+        </nav>
+      </div>
+      <p class="updated">生效日期：2026 年 12 月 30 日</p>
+
+      <p><strong>Statty</strong> 以隐私优先为设计原则。我们不收集、不存储、不出售，也不共享您的任何个人数据。</p>
+
+      <h2>1. 数据收集</h2>
+      <p>Statty <strong>无需</strong>注册账号，<strong>不含</strong>任何第三方广告 SDK，也<strong>不收集</strong>个人信息、统计分析或使用遥测数据。</p>
+
+      <h2>2. 相册访问与本地处理</h2>
+      <ul>
+        <li>您选择的照片与透明贴纸仅通过 Apple 注重隐私的系统照片选择器（<code>PhotosPicker</code>）访问，或通过 iOS 分享扩展经由设备本地私密 App Group 容器传递（导入后立即删除）。</li>
+        <li>所有图片编辑、Core Image 滤镜、Vision 贴纸检测与主体识别以及全分辨率渲染均 <strong>100% 在您的设备本地完成</strong>。</li>
+        <li>您的照片绝不会上传至任何外部服务器。</li>
+        <li>仅当您在 iOS 系统分享面板中主动选择保存或分享操作时，导出的图片才会写入相册或发送至其他应用。</li>
+      </ul>
+
+      <h2>3. 儿童隐私</h2>
+      <p>由于 Statty 不收集任何用户的个人信息，因此不会有意收集 13 岁以下儿童的任何数据。</p>
+
+      <h2>4. 政策更新</h2>
+      <p>若本隐私政策未来有更新，我们将在本页面公布修订版本并更新生效日期。</p>
+
+      <h2>5. 联系我们</h2>
+      <p>如对本隐私政策有任何疑问，请通过我们的公开支持页面联系我们：</p>
+      <p><a href="https://github.com/pamalite/statty-site/issues">github.com/pamalite/statty-site/issues</a></p>
+
+      <p style="margin-top: 24px;"><a href="./index-zh-hans.html">&larr; 返回 Statty 支持页面</a></p>
+    </section>
+
+    <footer>
+      &copy; 2026 Statty
+    </footer>
+  </main>
+</body>
+</html>

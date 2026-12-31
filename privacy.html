@@ -37,11 +37,43 @@
       backdrop-filter: blur(20px);
       -webkit-backdrop-filter: blur(20px);
     }
+    .top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
     .brand-header {
       display: flex;
       align-items: center;
       gap: 14px;
-      margin-bottom: 10px;
+    }
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px;
+      font-size: 0.78rem;
+    }
+    .lang-switch a,
+    .lang-switch span {
+      padding: 4px 10px;
+      border-radius: 999px;
+      text-decoration: none;
+      color: var(--muted);
+    }
+    .lang-switch a:hover {
+      color: var(--text);
+    }
+    .lang-switch .active {
+      background: rgba(255, 255, 255, 0.16);
+      color: var(--text);
+      font-weight: 600;
     }
     .app-icon {
       width: 44px;
@@ -88,11 +120,18 @@
 <body>
   <main class="container">
     <section class="card">
-      <div class="brand-header">
-        <a href="./index.html" aria-label="Back to Statty">
-          <img class="app-icon" src="./icon.png" alt="Statty App Icon" width="44" height="44" />
-        </a>
-        <h1>Privacy Policy</h1>
+      <div class="top-row">
+        <div class="brand-header">
+          <a href="./index.html" aria-label="Back to Statty">
+            <img class="app-icon" src="./icon.png" alt="Statty App Icon" width="44" height="44" />
+          </a>
+          <h1>Privacy Policy</h1>
+        </div>
+        <nav class="lang-switch" aria-label="Language">
+          <span class="active">EN</span>
+          <a href="./privacy-zh-hans.html">简体</a>
+          <a href="./privacy-zh-hant.html">繁體</a>
+        </nav>
       </div>
       <p class="updated">Effective Date: December 30, 2026</p>
 

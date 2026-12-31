@@ -38,11 +38,43 @@
       -webkit-backdrop-filter: blur(20px);
       margin-bottom: 20px;
     }
+    .top-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
     .brand-header {
       display: flex;
       align-items: center;
       gap: 16px;
-      margin-bottom: 14px;
+    }
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px;
+      font-size: 0.78rem;
+    }
+    .lang-switch a,
+    .lang-switch span {
+      padding: 4px 10px;
+      border-radius: 999px;
+      text-decoration: none;
+      color: var(--muted);
+    }
+    .lang-switch a:hover {
+      color: var(--text);
+    }
+    .lang-switch .active {
+      background: rgba(255, 255, 255, 0.16);
+      color: var(--text);
+      font-weight: 600;
     }
     .app-icon {
       width: 60px;
@@ -138,12 +170,19 @@
 <body>
   <main class="container">
     <section class="card">
-      <div class="brand-header">
-        <img class="app-icon" src="./icon.png" alt="Statty App Icon" width="60" height="60" />
-        <div>
-          <h1>Statty</h1>
-          <p class="subtitle">Activity Photo Overlay for iOS</p>
+      <div class="top-row">
+        <div class="brand-header">
+          <img class="app-icon" src="./icon.png" alt="Statty App Icon" width="60" height="60" />
+          <div>
+            <h1>Statty</h1>
+            <p class="subtitle">Activity Photo Overlay for iOS</p>
+          </div>
         </div>
+        <nav class="lang-switch" aria-label="Language">
+          <span class="active">EN</span>
+          <a href="./index-zh-hans.html">简体</a>
+          <a href="./index-zh-hant.html">繁體</a>
+        </nav>
       </div>
       <p>A lightweight, privacy-first iOS utility for layering transparent activity route &amp; telemetry stickers onto your run, ride, and outdoor photos.</p>
 
