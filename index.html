@@ -4,6 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Statty — Activity Photo Overlay for iOS</title>
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <link rel="apple-touch-icon" href="./icon.png" />
   <style>
     :root {
       color-scheme: dark;
@@ -36,10 +38,30 @@
       -webkit-backdrop-filter: blur(20px);
       margin-bottom: 20px;
     }
+    .brand-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+    .app-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+      flex-shrink: 0;
+    }
     h1 {
       font-size: 2rem;
-      margin: 0 0 8px;
+      margin: 0;
       letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+    .subtitle {
+      margin: 3px 0 0;
+      font-size: 0.9rem;
+      color: var(--muted);
     }
     h2 {
       font-size: 1.15rem;
@@ -116,7 +138,13 @@
 <body>
   <main class="container">
     <section class="card">
-      <h1>Statty</h1>
+      <div class="brand-header">
+        <img class="app-icon" src="./icon.png" alt="Statty App Icon" width="60" height="60" />
+        <div>
+          <h1>Statty</h1>
+          <p class="subtitle">Activity Photo Overlay for iOS</p>
+        </div>
+      </div>
       <p>A lightweight, privacy-first iOS utility for layering transparent activity route &amp; telemetry stickers onto your run, ride, and outdoor photos.</p>
 
       <div class="cta-row">
